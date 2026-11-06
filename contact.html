@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Délice Gourmand - Contact</title>
+   
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact et réservation</h1>
+        <p>Contactez-nous pour réserver une table !</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Accueil</a> |
+        <a href="menu.html">Notre menu</a> |
+        <a href="apropos.html">À propos</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Formulaire de réservation</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>1 - Vos coordonnées</legend>
+
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom"
+                           required autofocus maxlength="50"
+                           placeholder="Votre nom">
+                    <br><br>
+
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom"
+                           required maxlength="50"
+                           placeholder="Votre prénom">
+                    <br><br>
+
+                    <label for="date">Date de naissance :</label>
+                    <input type="date" id="date" name="date">
+                    <br><br>
+
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email" name="email"
+                           required placeholder="example@email.com">
+                    <br><br>
+
+                    <label for="site">Site web :</label>
+                    <input type="url" id="site" name="site"
+                           placeholder="https://monsite.com">
+                    <br><br>
+
+                    <label for="secret">Code secret :</label>
+                    <input type="password" id="secret" name="secret"
+                           minlength="6" maxlength="20">
+                    <br><br>
+
+                    Genre :
+                    <input type="radio" id="homme" name="genre"
+                           value="Homme" checked>
+                    <label for="homme">Homme</label>
+
+                    <input type="radio" id="femme" name="genre"
+                           value="Femme">
+                    <label for="femme">Femme</label>
+                    <br><br>
+
+                    <label for="pays">Pays :</label>
+                    <select id="pays" name="pays">
+                        <option value="Tunisie">Tunisie</option>
+                        <option value="France">France</option>
+                        <option value="Algérie">Algérie</option>
+                        <option value="Maroc">Maroc</option>
+                        <option value="Autre">Autre</option>
+                    </select>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>2 - Informations complémentaires</legend>
+
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone"
+                           pattern="[0-9]{8}"
+                           placeholder="12345678">
+                    <br><br>
+
+                    <label for="adresse">Adresse postale :</label>
+                    <input type="text" id="adresse" name="adresse"
+                           placeholder="Votre adresse">
+                    <br><br>
+
+                    <label for="postal">Code postal :</label>
+                    <input type="text" id="postal" name="postal"
+                           value="1000" maxlength="4">
+                    <br><br>
+
+                    <label for="semestre">Semestre :</label>
+                    <select id="semestre" name="semestre">
+                        <option value="S1">S1</option>
+                        <option value="S2">S2</option>
+                        <option value="S3">S3</option>
+                        <option value="S4">S4</option>
+                    </select>
+                    <br><br>
+
+                    <label for="region">Région préférée :</label>
+                    <select id="region" name="region">
+                        <option value="Tunis">Tunis</option>
+                        <option value="Sousse">Sousse</option>
+                        <option value="Sfax">Sfax</option>
+                        <option value="Djerba">Djerba</option>
+                        <option value="Tozeur">Tozeur</option>
+                    </select>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>3 - Goûts et centres d'intérêt</legend>
+
+                    Centres d'intérêt :
+                    <br>
+
+                    <input type="checkbox" id="culture"
+                           name="interets" value="Culture">
+                    <label for="culture">Culture</label>
+                    <br>
+
+                    <input type="checkbox" id="gastronomie"
+                           name="interets" value="Gastronomie">
+                    <label for="gastronomie">Gastronomie</label>
+                    <br>
+
+                    <input type="checkbox" id="plage"
+                           name="interets" value="Plage">
+                    <label for="plage">Plage</label>
+                    <br>
+
+                    <input type="checkbox" id="desert"
+                           name="interets" value="Désert">
+                    <label for="desert">Désert</label>
+                    <br><br>
+
+                    <label for="niveau">Niveau en HTML :</label>
+                    <input type="range" id="niveau" name="niveau"
+                           min="0" max="100" step="10">
+                    <br><br>
+
+                    <label for="note">Note de satisfaction :</label>
+                    <input type="number" id="note" name="note"
+                           min="1" max="10" step="1">
+                    <br><br>
+
+                    <label for="message">Message / Commentaire :</label>
+                    <br>
+                    <textarea id="message" name="message"
+                              rows="5" cols="40"
+                              placeholder="Votre message..."></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>4 - Photo</legend>
+
+                    <label for="photo">Photo de profil :</label>
+                    <input type="file" id="photo" name="photo"
+                           accept="image/*">
+
+                </fieldset>
+
+                <br>
+
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Effacer">
+
+            </form>
+            <p>
+    <a href="index.html">Retour à l'accueil</a>
+</p>
+        </section>
+
+        <section>
+            <h2>Nos coordonnées</h2>
+
+            <p>Adresse : Centre-ville, Tunisie.</p>
+
+            <p>Téléphone : 70 123 456</p>
+
+            <p>
+                E-mail :
+                <a href="mailto:contact@delicegourmand.example">
+                    contact@delicegourmand.example
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Le Délice Gourmand</p>
+    </footer>
+
+</body>
+</html>
