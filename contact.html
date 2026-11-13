@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Délice Gourmand - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact et réservation</h1>
+        <p>Contactez-nous pour réserver une table !</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="menu.html">Notre menu</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Formulaire de réservation</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>1 - Vos coordonnées</legend>
+
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom"
+                           required autofocus maxlength="50"
+                           placeholder="Votre nom">
+                    <br><br>
+
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom"
+                           required maxlength="50"
+                           placeholder="Votre prénom">
+                    <br><br>
+
+                    <label for="date">Date de naissance :</label>
+                    <input type="date" id="date" name="date">
+                    <br><br>
+
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email" name="email"
+                           required placeholder="example@email.com">
+                    <br><br>
+
+                    <label for="site">Site web :</label>
+                    <input type="url" id="site" name="site"
+                           placeholder="https://monsite.com">
+                    <br><br>
+
+                    <label for="secret">Code secret :</label>
+                    <input type="password" id="secret" name="secret"
+                           minlength="6" maxlength="20">
+                    <br><br>
+
+                    Genre :
+                    <input type="radio" id="homme" name="genre"
+                           value="Homme">
+                    <label for="homme">Homme</label>
+
+                    <input type="radio" id="femme" name="genre"
+                           value="Femme">
+                    <label for="femme">Femme</label>
+                    <br><br>
+
+                    <label for="pays">Pays :</label>
+                    <select id="pays" name="pays">
+                        <option value="Tunisie">Tunisie</option>
+                        <option value="France">France</option>
+                        <option value="Algérie">Algérie</option>
+                        <option value="Maroc">Maroc</option>
+                        <option value="Autre">Autre</option>
+                    </select>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>2 - Informations complémentaires</legend>
+
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone"
+                           pattern="[0-9]{8}"
+                           placeholder="12345678">
+                    <br><br>
+
+                    <label for="adresse">Adresse postale :</label>
+                    <input type="text" id="adresse" name="adresse"
+                           placeholder="Votre adresse">
+                    <br><br>
+
+                    <label for="postal">Code postal :</label>
+                    <input type="text" id="postal" name="postal"
+                           pattern="[0-9]{4}"
+                           maxlength="4" placeholder="1000">
+                    <br><br>
+
+                    <label for="region">Région :</label>
+                    <select id="region" name="region">
+                        <option value="Tunis">Tunis</option>
+                        <option value="Sousse">Sousse</option>
+                        <option value="Sfax">Sfax</option>
+                        <option value="Djerba">Djerba</option>
+                        <option value="Tozeur">Tozeur</option>
+                        <option value="Monastir">Monastir</option>
+                        <option value="Mahdia">Mahdia</option>
+                    </select>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>3 - Goûts et préférences</legend>
+
+                    <label for="allergies">Allergies :</label>
+                    <input type="text" id="allergies" name="allergies"
+                           maxlength="50"
+                           placeholder="Vos allergies">
+                    <br><br>
+
+                    <label for="message">Message / Commentaire :</label>
+                    <br>
+                    <textarea id="message" name="message"
+                              rows="5" cols="40"
+                              placeholder="Votre message..."></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>4 - Photo</legend>
+
+                    <label for="photo">Photo de profil :</label>
+                    <input type="file" id="photo" name="photo"
+                           accept="image/*">
+
+                </fieldset>
+
+                <br>
+
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Effacer">
+
+            </form>
+
+            <p>
+                <a href="index.html">Retour à l'accueil</a>
+            </p>
+
+        </section>
+
+        <section>
+            <h2>Nos coordonnées</h2>
+
+            <p>Adresse : Centre-ville, Tunisie.</p>
+            <p>Téléphone : 70 123 456</p>
+
+            <p>
+                E-mail :
+                <a href="mailto:contact@delicegourmand.example">
+                    contact@delicegourmand.example
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Le Délice Gourmand</p>
+    </footer>
+
+</body>
+</html>
+
